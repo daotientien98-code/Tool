@@ -1,0 +1,6 @@
+{
+  "name": "TSG Decoder",
+  "description": "Giải mã Base64+XOR từ ToolSaiGon và phân tích chuỗi cầu độc lập bằng Markov & 3 cầu phụ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

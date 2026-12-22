@@ -1,0 +1,104 @@
+<resources>
+    <string name="app_name">TSG Decoder</string>
+    <string name="app_subtitle">Giải mã XOR &amp; Phân tích độc lập</string>
+
+    <!-- Navigation -->
+    <string name="nav_analyze">Phân tích</string>
+    <string name="nav_derived">Cầu phụ</string>
+    <string name="nav_lab">Công cụ</string>
+
+    <!-- Common Actions -->
+    <string name="action_refresh">Làm mới</string>
+    <string name="action_auto_on">Auto: Bật</string>
+    <string name="action_auto_off">Auto: Tắt</string>
+    <string name="action_retry">Thử lại</string>
+    <string name="action_save">Lưu</string>
+    <string name="action_clear">Xóa</string>
+    <string name="action_decode">Giải mã</string>
+    <string name="action_import_json">Nhập JSON</string>
+    <string name="action_login_sync">Đăng nhập &amp; Đồng bộ</string>
+    <string name="action_sync_session">Đồng bộ phiên</string>
+    <string name="action_close">Đóng</string>
+    <string name="action_paste">Dán</string>
+    <string name="action_load_sample">Nạp mẫu kiểm thử</string>
+
+    <!-- Status Messages -->
+    <string name="status_connecting">Đang kết nối...</string>
+    <string name="status_online_tables">%1$s (%2$d bàn)</string>
+    <string name="status_need_login">Cần đăng nhập (%1$d)</string>
+    <string name="status_need_login_html">Cần đăng nhập toolsaigon.com</string>
+    <string name="status_http_error">Lỗi HTTP %1$d</string>
+    <string name="status_no_tables">JSON không có danh sách bàn</string>
+    <string name="status_parse_error">Lỗi parse JSON</string>
+    <string name="status_network_error">Lỗi mạng hoặc kết nối bị chặn</string>
+    <string name="status_timeout">Timeout API</string>
+    <string name="status_source_online">Online</string>
+    <string name="status_source_manual">Nhập thủ công</string>
+    <string name="status_source_sample">Mẫu thuật toán</string>
+    <string name="status_paused_tag">Dừng</string>
+
+    <!-- Dashboard -->
+    <string name="section_select_table">Chọn bàn phân tích</string>
+    <string name="label_local_algo">THUẬT TOÁN GIẢI MÃ</string>
+    <string name="label_server_algo">SERVER TOOLSAIGON</string>
+    <string name="label_waiting">CHỜ...</string>
+    <string name="label_waiting_road">Chờ cầu...</string>
+    <string name="label_waiting_api">Chờ API...</string>
+    <string name="label_no_history">Chưa có lịch sử</string>
+    <string name="label_server_real">Thật: %1$d✓/%2$d✗ (%3$d%%)</string>
+    <string name="label_banker">BANKER</string>
+    <string name="label_player">PLAYER</string>
+    <string name="label_tie">TIE</string>
+    <string name="label_consensus">Đồng thuận: %1$s</string>
+    <string name="label_divergent">Phân kỳ tín hiệu</string>
+    <string name="label_decoded_road_title">Cầu đã giải mã (%1$d ván · B:%2$d P:%3$d T:%4$d)</string>
+    <string name="label_view_beads">Chuỗi hạt</string>
+    <string name="label_view_big_road">Cầu chính</string>
+    <string name="label_history_title">Lịch sử Server (%1$d ván gần nhất)</string>
+    <string name="label_engine_breakdown">Chi tiết 3 tầng thuật toán</string>
+    <string name="label_engine_markov">Markov đa bậc (1–4)</string>
+    <string name="label_engine_streak">Cầu bệt &amp; Đảo 1-1 / 2-2</string>
+    <string name="label_engine_derived">3 Cầu phụ (Mắt lớn / Nhỏ / Gián)</string>
+    <string name="label_raw_payload">Chuỗi mã hóa &amp; Khóa XOR</string>
+    <string name="label_disclaimer">Công cụ chỉ giải mã dữ liệu và phân tích xác suất thống kê để tham khảo.</string>
+
+    <!-- Empty & Auth Banner -->
+    <string name="empty_title">Chưa có dữ liệu bàn</string>
+    <string name="empty_desc">Hãy đăng nhập toolsaigon.com để đồng bộ Cookie/Token, hoặc dán JSON / giải mã chuỗi Base64+XOR trực tiếp tại tab Công cụ.</string>
+
+    <!-- Derived Roads Tab -->
+    <string name="derived_title">Phân tích 3 Cầu phụ</string>
+    <string name="derived_big_eye">Mắt Lớn (Big Eye)</string>
+    <string name="derived_small">Cầu Nhỏ (Small)</string>
+    <string name="derived_roach">Cầu Gián (Cockroach)</string>
+    <string name="derived_ask_title">Mô phỏng Hỏi cầu (Ask B / Ask P)</string>
+    <string name="derived_markov_table">Bảng khớp mẫu Markov</string>
+    <string name="derived_order">Bậc %1$d</string>
+    <string name="derived_no_matches">Chưa đủ mẫu trùng khớp trong chuỗi cầu hiện tại.</string>
+    <string name="derived_full_history">Toàn bộ lịch sử Server</string>
+    <string name="derived_need_more">Cần ít nhất 6 ván B/P để tính đủ 3 cầu phụ.</string>
+
+    <!-- Lab & Settings Tab -->
+    <string name="lab_decoder_title">Giải mã Base64 + XOR độc lập</string>
+    <string name="lab_b64_hint">Chuỗi Base64 (trường result)</string>
+    <string name="lab_key_hint">Khóa XOR (số nguyên)</string>
+    <string name="lab_import_title">Nhập JSON từ /api/tables</string>
+    <string name="lab_import_hint">Dán phản hồi JSON chứa danh sách bàn...</string>
+    <string name="lab_auth_title">Kết nối &amp; Xác thực ToolSaiGon</string>
+    <string name="lab_api_url_hint">URL API (mặc định toolsaigon.com/api/tables)</string>
+    <string name="lab_token_hint">Bearer JWT Token (tùy chọn)</string>
+    <string name="lab_cookie_active">Cookie phiên: Đã đồng bộ</string>
+    <string name="lab_cookie_empty">Cookie phiên: Chưa có</string>
+    <string name="lab_interval_title">Chu kỳ tự động làm mới</string>
+    <string name="lab_saved_msg">Đã lưu cấu hình kết nối</string>
+    <string name="lab_sync_success">Đã đồng bộ Cookie/Token từ phiên web</string>
+    <string name="lab_sync_empty">Chưa phát hiện Cookie/Token đăng nhập trên trang</string>
+    <string name="lab_url_invalid">Chỉ chấp nhận đường dẫn HTTPS hợp lệ</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_refresh">Làm mới dữ liệu bàn</string>
+    <string name="cd_auto_toggle">Bật hoặc tắt tự động làm mới</string>
+    <string name="cd_back">Quay lại</string>
+    <string name="cd_clear_input">Xóa nội dung</string>
+    <string name="cd_toggle_visibility">Ẩn hoặc hiện Token</string>
+</resources>
